@@ -1,0 +1,8 @@
+# Single-file preview generated from index.html + img/ (images inlined as base64)
+meto-sns-lp.html
+
+# Local env / OS / editor files
+.env
+.env.*
+.DS_Store
+node_modules/
